@@ -1,0 +1,105 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+html,
+body {
+    position: relative;
+    height: 100vh;
+    width: 100%;
+    overflow: hidden;
+}
+
+.hero-bg {
+    height: 100%;
+    width: 100%;
+    display: flex;
+}
+
+.split-left {
+    width: 60%;
+    background-color: #ffb700;
+}
+
+.split-right {
+    width: 40%;
+    background-color: #fdddb2;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 30px;
+    position: absolute;
+    width: 100%;
+    top: 20px;
+}
+
+.logo img {
+    width: 10rem;
+}
+
+.hamburger span i {
+    font-size: 2.5rem;
+}
+
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    width: 100%;
+    position: absolute;
+    bottom: 11%;
+}
+.hero-text {
+    height: 400px;
+    padding-left: 1rem;
+    display: flex;
+    gap: .9rem;
+    flex-direction: column;
+    justify-content: center;
+}
+.upper-text{
+    font-weight: bold;
+    font-size: small;
+    letter-spacing: 3px;
+}
+.hero-text h1{
+    font-size: 7rem;
+}
+.hero-text .hero-description{
+    line-height: 1.5; 
+    color: #373434;
+}
+.lower-text{
+    font-weight: bold;
+}
+.lower-text span{
+    margin-right: 5px;
+}
+.hero-image img{
+    width: 500px;
+}
+
+.hero-dots{
+    display: flex;
+    flex-direction: column;
+    gap: .7rem;
+}
+
+.yellow-dot{
+    color: #ffb700;
+}
+.pokeball{
+    height: 200px;
+    width: 200px;
+    position: absolute;
+    transform: translate(20%, -65%);
+}
+.pokeball img{
+    width: 100%;
+}
