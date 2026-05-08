@@ -40,9 +40,8 @@ project-2-pikachu/
 
 ## Live Demo
 
-🚀 [View Live Demo](#)
-
-*Add your Netlify/GitHub Pages link here*
+[see here](https://pikachu-ui.netlify.app/)
 
 
 *Made as part of the @sharyians Coding School UI practice curriculum*
+
